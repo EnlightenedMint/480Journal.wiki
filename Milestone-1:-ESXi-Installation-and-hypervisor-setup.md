@@ -28,3 +28,19 @@ A new datastore was created named datastore2-NAMEOFSYSTEM:
 
 No settings were changed minus the name change
 
+In the datastore browser a new directory was created on the newly created datastore: 
+![image](https://user-images.githubusercontent.com/70814400/214146708-7fe4aa04-7563-415f-875a-92f245d750ae.png)
+
+ISOs were then pulled into the directory via SSH.
+
+Host -> Actions -> Services -> Enable SSH
+
+![image](https://user-images.githubusercontent.com/70814400/214146978-68a98f96-0f69-4238-8db6-a0839eebcab3.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214147201-4a3c2d47-b741-4f9b-a43a-f544286b63ce.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214147446-cb9df7e5-72de-43eb-b008-e45160153d05.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214147593-cd085011-9a27-4eb7-be8a-658c80910ce7.png)
+
+Xubuntu, VCSA, and vyOS were pulled
