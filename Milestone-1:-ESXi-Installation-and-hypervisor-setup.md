@@ -16,3 +16,15 @@ Afterwards, ESXi was installed using the provided thumb drive and network settin
 ![image](https://user-images.githubusercontent.com/70814400/214144922-afb8aaca-e695-4a4e-97de-cd8e14041e7b.png)
 
 
+***
+
+ISOs and Networking
+
+A new datastore was created named datastore2-NAMEOFSYSTEM:
+
+![image](https://user-images.githubusercontent.com/70814400/214146390-82fcb676-85e8-447b-9237-35159d5b04b1.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214146480-a88f2233-c1ce-4331-ad22-74db674f036f.png)
+
+No settings were changed minus the name change
+
