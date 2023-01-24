@@ -80,5 +80,27 @@ Turn the VM on and open the console in a new tab or window.
 
 Install Image -> settings at default.
 
+Once the image has been installed and the box has been restarted, login and go into the config mode. 
+
+Hardware IDs will be removed for an easier time when making copies of the machine.
+
+Use the following command for each interface (see available interfaces with `show interfaces`: 
+
+![image](https://user-images.githubusercontent.com/70814400/214436976-6a4fb662-d9f2-45af-9938-a3d15637edd9.png)
+
+commit -> save
+
+Set DHCP for eth0:
+
+`set interfaces ethernet eth0 address dhcp`
+
+Set SSH:
+
+![image](https://user-images.githubusercontent.com/70814400/214437344-f786768e-e026-48da-8aa8-5e9cb166fb0f.png)
+
+Power off system after the changes have been saved. Remove CDROM so that image on CD is not cloned. DATASTORE ISO --> HOST DEVICE in settings
+
+Create a snapshot of the system once CDROM has been removed and system is off.
+
 
 
