@@ -51,3 +51,9 @@ Adding a new switch:
 ![image](https://user-images.githubusercontent.com/70814400/214187977-630dbeb6-69b4-4fb0-9f82-e0fa3578124a.png)
 
 Remove uplink
+
+Adding a port group:
+
+![image](https://user-images.githubusercontent.com/70814400/214188426-f85a9e5b-8323-4d28-b324-2fedcc5f307f.png)
+
+Make sure to add it to the newly created switch
