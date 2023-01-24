@@ -57,3 +57,28 @@ Adding a port group:
 ![image](https://user-images.githubusercontent.com/70814400/214188426-f85a9e5b-8323-4d28-b324-2fedcc5f307f.png)
 
 Make sure to add it to the newly created switch
+***
+Firewall with vyOS:
+
+Go to virutal machines and create or register a virtual machine:
+
+![image](https://user-images.githubusercontent.com/70814400/214434045-c0799768-cced-40a1-a856-440761fb59a8.png)
+
+Store on the new datastore and continue until you configure the system specs.
+
+Create a new network adapter and set the following settings: 
+
+![image](https://user-images.githubusercontent.com/70814400/214434528-f5b65909-30a6-4b0e-81b2-9300f03c0bd4.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214434558-76202627-1c23-4441-9ff5-ed11e44ef3be.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214434575-fc4698a4-faed-43dc-bdeb-5f4b3b6254d5.png)
+
+Confirm settings and finish.
+
+Turn the VM on and open the console in a new tab or window.
+
+Install Image -> settings at default.
+
+
+
