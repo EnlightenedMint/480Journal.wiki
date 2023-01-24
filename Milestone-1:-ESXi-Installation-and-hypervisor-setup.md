@@ -105,3 +105,27 @@ Create a snapshot of the system once CDROM has been removed and system is off.
 Set 2nd network device to the 480-WAN and boot the system up.
 
 set the password to your liking: `set system login user vyos authentication plaintext-password <password>`
+
+Delete the dhcp from eth0: `delete interfaces ethernet eth0 address dhcp `
+
+`set interfaces ethernet eth0 address 192.168.7.COLUMN=G/SUBMASK` **Confirm connection by pinging gateway
+
+![image](https://user-images.githubusercontent.com/70814400/214439679-77cef4cd-481b-4b72-b5d8-f8e79110c53c.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214439891-e4a7ce43-258f-4ea8-b7bd-5d311ce9454f.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214440006-96cdbfa6-6e8c-4d63-9325-92da68b49df4.png)
+
+DNS FORWARDING:
+
+![image](https://user-images.githubusercontent.com/70814400/214440218-50b2ec53-ebef-413d-94ef-f8e67d761c8f.png)
+![image](https://user-images.githubusercontent.com/70814400/214440268-bb7262a2-34aa-4869-bba5-954f514470c0.png)
+
+
+NAT RULE: 
+
+![image](https://user-images.githubusercontent.com/70814400/214440534-ae02dce0-0f23-454b-b214-55819f10b156.png)
+
+Host name:
+![image](https://user-images.githubusercontent.com/70814400/214440612-f1972083-eb74-485a-b6a9-84cd22bbb28d.png)
+
