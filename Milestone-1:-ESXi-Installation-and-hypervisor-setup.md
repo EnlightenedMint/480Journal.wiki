@@ -102,5 +102,5 @@ Power off system after the changes have been saved. Remove CDROM so that image o
 
 Create a snapshot of the system once CDROM has been removed and system is off.
 
-
+Set 2nd network device to the 480-WAN and boot the system up.
 
