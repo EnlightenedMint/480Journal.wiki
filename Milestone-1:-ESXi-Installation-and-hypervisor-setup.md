@@ -104,3 +104,4 @@ Create a snapshot of the system once CDROM has been removed and system is off.
 
 Set 2nd network device to the 480-WAN and boot the system up.
 
+set the password to your liking: `set system login user vyos authentication plaintext-password <password>`
