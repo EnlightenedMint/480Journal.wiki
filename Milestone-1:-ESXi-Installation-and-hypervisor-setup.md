@@ -44,3 +44,10 @@ Host -> Actions -> Services -> Enable SSH
 ![image](https://user-images.githubusercontent.com/70814400/214147593-cd085011-9a27-4eb7-be8a-658c80910ce7.png)
 
 Xubuntu, VCSA, and vyOS were pulled
+
+Adding a new switch:
+
+![image](https://user-images.githubusercontent.com/70814400/214187826-be309a02-e297-4805-9c42-f01694f5c5d9.png)
+![image](https://user-images.githubusercontent.com/70814400/214187977-630dbeb6-69b4-4fb0-9f82-e0fa3578124a.png)
+
+Remove uplink
