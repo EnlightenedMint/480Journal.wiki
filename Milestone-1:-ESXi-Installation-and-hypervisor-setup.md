@@ -129,3 +129,18 @@ NAT RULE:
 Host name:
 ![image](https://user-images.githubusercontent.com/70814400/214440612-f1972083-eb74-485a-b6a9-84cd22bbb28d.png)
 
+
+***
+
+XUBUNTU VM INSTALL AND SET UP:
+
+Install the VM using the same method for the vyOS installation except change the following setttings:
+
+![image](https://user-images.githubusercontent.com/70814400/214655004-840be9d7-3863-4f27-873a-c79d9e8be9e4.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214655033-793da027-fbd8-43f0-a449-6c6dc50eeff1.png)
+
+![image](https://user-images.githubusercontent.com/70814400/214655059-a6efd68f-b92f-44b4-8330-5a623ce73321.png)
+
+Install XUbuntu using the default settings.
+
