@@ -150,4 +150,10 @@ Wget -> run with `sh`
 
 Shutdown -> remove CDROM and create a snapshot -> Switch Net to 480-WAN
 
-Add a new sudo user
+Add a new sudo user and delete the user created when first installing XUbuntu
+
+Connecting the box to the net:
+
+![image](https://user-images.githubusercontent.com/70814400/214674033-68be22d3-517d-4ddd-bd82-2c6e8128fff4.png)
+
+Set hostname: `sudo hostnamectl set-hostname xubuntuwan`
