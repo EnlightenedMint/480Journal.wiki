@@ -144,3 +144,10 @@ Install the VM using the same method for the vyOS installation except change the
 
 Install XUbuntu using the default settings.
 
+Run the XUbuntu script on the new machine: (https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
+
+Wget -> run with `sh`
+
+Shutdown -> remove CDROM and create a snapshot -> Switch Net to 480-WAN
+
+Add a new sudo user
