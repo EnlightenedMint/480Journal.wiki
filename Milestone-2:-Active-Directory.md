@@ -57,6 +57,10 @@ Adding ADDS, DNS, RDP, and DHCP via Terminal on XUbuntu:
 
 ADDS:
 
-`Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools`
+`Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools` - Add ADDS
 
-`Install-ADDSForest -DomainName bryan.local -InstallDNS`
+`Install-ADDSForest -DomainName bryan.local -InstallDNS` - Forest and install DNS
+
+`New-ADUser -Name "USERNAMEADM" -Accountpassword (Read-Host -AsSecureString "AccountPassword") -Enabled $true` - Create user and enable
+
+`Add-ADGroupMember -Identity "Domain Admins" -Members USERNAMEADM` - Set as Admin
