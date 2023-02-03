@@ -64,3 +64,9 @@ ADDS:
 `New-ADUser -Name "USERNAMEADM" -Accountpassword (Read-Host -AsSecureString "AccountPassword") -Enabled $true` - Create user and enable
 
 `Add-ADGroupMember -Identity "Domain Admins" -Members USERNAMEADM` - Set as Admin
+
+DNS: 
+
+`Add-DnsServerResourceRecordA -Name "host23" -ZoneName "contoso.com" -AllowUpdateAny -IPv4Address "172.18.99.23"` This example adds a type A DNS record for a host named host23 in the zone named contoso.com. The command specifies AllowUpdateAny
+
+`Add-DnsServerResourceRecordPtr -Name "17" -ZoneName "0.168.192.in-addr.arpa" -AllowUpdateAny -PtrDomainName "host17.contoso.com"` This command adds a type PTR DNS record in the zone named contoso.com. The record maps IP address 192.168.0.17 to the name host17.contoso.com. The command includes the AllowUpdateAny parameter
