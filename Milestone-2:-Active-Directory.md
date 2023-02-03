@@ -42,3 +42,17 @@ Open file in editor once more and copy the XML line and paste into PShell
 
 Remove ROM and take a snapshot like previous installations
 
+
+***
+
+Networking:
+
+Swap to the 480 network and change network settings according to spreadsheet. Local server -> Ethernet 0 -> Properties -> IPV4 -> Properties
+
+![image](https://user-images.githubusercontent.com/70814400/216667396-2cfcbbcb-3973-4f83-a041-b22f10641993.png)
+
+In the Local server tab, change the hostname.
+
+Adding ADDS, DNS, RDP, and DHCP via Terminal on XUbuntu:
+
+asdfasdf
