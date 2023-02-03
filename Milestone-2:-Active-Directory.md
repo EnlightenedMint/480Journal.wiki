@@ -55,4 +55,8 @@ In the Local server tab, change the hostname.
 
 Adding ADDS, DNS, RDP, and DHCP via Terminal on XUbuntu:
 
-asdfasdf
+ADDS:
+
+`Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools`
+
+`Install-ADDSForest -DomainName bryan.local -InstallDNS`
