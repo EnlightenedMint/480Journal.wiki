@@ -85,3 +85,8 @@ DHCP:
 
 `Restart-Service dhcpserver` - restarts the DHCP service on the local computer
 
+`Add-DHCPServerv4Scope -Name “Name of Scope” -StartRange 10.0.17.101-EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active` - Adds a scope with the specified parameters
+
+`Set-DhcpServerv4Scope -ScopeId 10.0.17.0-LeaseDuration 60.00:00:00` - Sets lease duration to 60 days
+
+`Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain bryan.local -DnsServer 10.0.17.4 -Router 10.0.17.2` - Authorizes DHCP to work in domain
