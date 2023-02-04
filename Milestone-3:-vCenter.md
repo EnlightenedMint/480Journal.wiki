@@ -30,3 +30,6 @@ Add host:
 
 ![image](https://user-images.githubusercontent.com/70814400/216793018-3feb0aa9-f395-4148-ae35-742d4d8361e6.png)
 
+Change IP to .27
+
+And keep all settings default **Will add license at a later date
