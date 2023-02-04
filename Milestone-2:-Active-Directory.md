@@ -90,3 +90,9 @@ DHCP:
 `Set-DhcpServerv4Scope -ScopeId 10.0.17.0-LeaseDuration 60.00:00:00` - Sets lease duration to 60 days
 
 `Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain bryan.local -DnsServer 10.0.17.4 -Router 10.0.17.2` - Authorizes DHCP to work in domain
+
+Restart DHCP and check scope and DHCP in DC with:
+
+`Get-DhcpServerv4Scope`
+
+`Get-DhcpServerInDC'
