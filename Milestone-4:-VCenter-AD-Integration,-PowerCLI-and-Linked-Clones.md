@@ -12,7 +12,11 @@ Fill out info and acknowledge the node reboot
 
 ![image](https://user-images.githubusercontent.com/70814400/217392362-21a849fe-e1af-4756-9f3c-65f1831f84a5.png)
 
+Create an OU in AD users and computers
 ![image](https://user-images.githubusercontent.com/70814400/217392626-ddde88de-3866-45d7-a4a6-5c3f2c5f3685.png)
+
+Create sub OU
+![image](https://user-images.githubusercontent.com/70814400/217392704-5ab32866-eb82-4c80-b3e0-9088fc802dc8.png)
 
 
 4.2:
