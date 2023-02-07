@@ -17,6 +17,7 @@ Create an OU in AD users and computers
 
 Create sub OU
 ![image](https://user-images.githubusercontent.com/70814400/217392704-5ab32866-eb82-4c80-b3e0-9088fc802dc8.png)
+![image](https://user-images.githubusercontent.com/70814400/217392854-616da85e-a671-41d9-ad73-2af613cab4ba.png)
 
 
 4.2:
