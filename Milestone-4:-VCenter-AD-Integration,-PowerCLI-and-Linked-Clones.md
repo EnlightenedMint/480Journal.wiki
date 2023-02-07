@@ -4,5 +4,14 @@
 
 `Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CryptoProviderName "ECDSA_P256#Microsoft Software Key Storage Provider" -KeyLength 256 -HashAlgorithmName SHA256` - installs a new Enterprise Root CA using the provider named ECDSA_P256 Microsoft Software Key Storage Provider, key length of 256, and the hash algorithm named SHA 256.
 
+![image](https://user-images.githubusercontent.com/70814400/217391668-e886616b-8fae-43ad-a34f-7d566d9b5061.png)
+![image](https://user-images.githubusercontent.com/70814400/217391732-598085e9-758e-4873-b7f9-80fd90a624e3.png)
+![image](https://user-images.githubusercontent.com/70814400/217391852-86f55232-13e8-468d-b36f-0874a350a7e0.png)
+
+Fill out info and acknowledge the node reboot
+
+![image](https://user-images.githubusercontent.com/70814400/217392362-21a849fe-e1af-4756-9f3c-65f1831f84a5.png)
+
+
 4.2:
 
