@@ -12,6 +12,8 @@ Fill out info and acknowledge the node reboot
 
 ![image](https://user-images.githubusercontent.com/70814400/217392362-21a849fe-e1af-4756-9f3c-65f1831f84a5.png)
 
+![image](https://user-images.githubusercontent.com/70814400/217392626-ddde88de-3866-45d7-a4a6-5c3f2c5f3685.png)
+
 
 4.2:
 
