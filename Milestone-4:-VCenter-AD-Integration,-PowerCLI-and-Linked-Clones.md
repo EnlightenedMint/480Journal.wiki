@@ -19,7 +19,27 @@ Create sub OU
 ![image](https://user-images.githubusercontent.com/70814400/217392704-5ab32866-eb82-4c80-b3e0-9088fc802dc8.png)
 ![image](https://user-images.githubusercontent.com/70814400/217392854-616da85e-a671-41d9-ad73-2af613cab4ba.png)
 
+On XUbuntu WAN run:
 
+`openssl s_client -connect dc1:636 -showcerts`
+
+Copy cert to management box
+
+-
+
+Move your named admin from default location to 480/Accounts OU
+
+-
+
+![image](https://user-images.githubusercontent.com/70814400/217593255-18224b0b-f5b5-4167-a28e-14a9c8647f68.png)
+
+![image](https://user-images.githubusercontent.com/70814400/217600199-3f6f2ee2-7b23-425f-affe-a6efa925a23f.png)
+
+![image](https://user-images.githubusercontent.com/70814400/217601304-c6986d27-801e-4192-bad5-ed51f81597d2.png)
+
+![image](https://user-images.githubusercontent.com/70814400/217601562-288fb09a-c347-41a8-9f88-0657db77c069.png)
+
+![image](https://user-images.githubusercontent.com/70814400/217601746-4bc3643a-6629-4a73-adc0-6357d922bb78.png)
 
 
 4.2:
