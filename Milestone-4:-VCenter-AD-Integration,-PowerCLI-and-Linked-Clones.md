@@ -63,3 +63,9 @@ Installed dependencies on XUbuntu from the following URL: greenmountaincyber.com
 ![image](https://user-images.githubusercontent.com/70814400/218190414-26606393-dda6-411c-8162-dc16ecca1708.png)
 
 ![image](https://user-images.githubusercontent.com/70814400/218192139-a4cc53d1-4de8-49a4-b1ba-dfd3402c89c3.png)
+
+![image](https://user-images.githubusercontent.com/70814400/218192520-80a2f32d-6b2a-4780-8b57-dde84752bbd7.png)
+
+![image](https://user-images.githubusercontent.com/70814400/218192560-ebf04db6-58b0-4a8c-b708-a2335a79cf41.png)
+
+![image](https://user-images.githubusercontent.com/70814400/218192587-e9955d1c-d54e-47ac-b513-a54c9933fea6.png)
