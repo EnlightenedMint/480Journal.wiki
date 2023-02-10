@@ -45,3 +45,5 @@ Move your named admin from default location to 480/Accounts OU
 4.2:
 
 Installed dependencies on XUbuntu from the following URL: greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies
+
+![image](https://user-images.githubusercontent.com/70814400/218185640-ed1620ca-3f7e-4412-a17f-81c7e1d737ab.png)
