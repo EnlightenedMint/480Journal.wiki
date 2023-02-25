@@ -74,7 +74,20 @@ Installed dependencies on XUbuntu from the following URL: greenmountaincyber.com
 
 Cloner Script:
 
-afasfasf
+```
+$vm = Read-Host -Prompt "Enter name of VM you want to clone: "
+$snapshot = Get-Snapshot  -VM $vm -Name "Base"
+$vmhost = Get-VMHost -Name "192.168.7.27"
+$ds = Get-DataStore -Name "datastore2-super17"
+$linkedclone = "{0}.linked" -f $vm.name
+$linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -DataStore $ds
+$linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN
+$newvmmei = Read-Host "Name the new VM: "
+$newvm = New-VM -Name $newvmmei -VM $linkedvm -VMHost $vmhost -DataStore $ds
+$linkedvm | Remove-VM
+
+
+```
 
 -
 
