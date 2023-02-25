@@ -74,3 +74,8 @@ Installed dependencies on XUbuntu from the following URL: greenmountaincyber.com
 
 Cloner Script:
 
+afasfasf
+
+-
+
+Ubuntu server created using following instructions: https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
