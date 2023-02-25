@@ -79,3 +79,9 @@ afasfasf
 -
 
 Ubuntu server created using following instructions: https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
+
+-
+
+AWX creation - 
+
+Edit the cloner script to add a network adapter change and run it again targeting the ubuntu server base image
