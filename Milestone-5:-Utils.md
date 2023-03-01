@@ -15,4 +15,6 @@ Select Assign License and copy the license key from the e-mail - Check License a
 Install VSCode with Pshell extension using website and GUI
 
 ***
+Create the skeleton module following the instructions in the video
+
 Code: 
