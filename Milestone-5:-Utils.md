@@ -17,4 +17,4 @@ Install VSCode with Pshell extension using website and GUI
 ***
 Create the skeleton module following the instructions in the video
 
-Code: 
+Code: https://github.com/EnlightenedMint/480Journal
