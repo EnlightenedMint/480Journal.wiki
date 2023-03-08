@@ -4,3 +4,43 @@ https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility
 
 Code:
 
+```
+
+>
+
+function SwitchCreation([string] $SwitchName, [string] $PortName){
+    try{
+
+    New-VirtualSwitch -VMHost '192.168.7.27' -Name $SwitchName
+    Get-VMHost '192.168.7.27' | Get-VirtualSwitch -Name $SwitchName | New-VirtualPortGroup -Name $PortName
+
+    }
+    catch{
+
+        Write-Host "Error with creating Switch/Port"
+
+    }
+
+
+}
+
+function Get-VMInfo([string] $VMName){
+    
+    $vm = Get-VM -Name $VMName
+    $netAdapter = Get-NetworkAdapter -VM $vm | Select-Object -First 1
+    $mac = $netAdapter.MacAddress
+    $ip = (Get-VM | Where-Object {$_.name -eq $VMName}).Guest.IPAddress[0]
+    $vmname = $vm.Name
+    $result = @{
+
+        VMName = $VMName
+        IPAddr = $ip
+        MacAddr = $mac
+
+    }
+
+    return New-Object PSObject -Property $result
+
+}
+
+```
