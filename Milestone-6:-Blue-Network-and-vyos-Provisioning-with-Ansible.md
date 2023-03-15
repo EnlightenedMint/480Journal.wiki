@@ -57,3 +57,8 @@ cat >> ~/.ansible.cfg << EOF
 [defaults]
 host_key_checking = false
 EOF
+
+
+***
+
+Ansible files: https://github.com/EnlightenedMint/480Journal/tree/main/ansible
